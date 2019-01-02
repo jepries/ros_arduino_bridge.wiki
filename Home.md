@@ -19,9 +19,6 @@ What we are building:
 
 ![Pi meets Arduino](https://github.com/jepries/ros_arduino_bridge/blob/kinetic-devel/images/pi_arduino_bridge.jpg)
 
-
-
-
-
+The pinout we are using can be found in the linked Google document at the top of this page.
 
 
